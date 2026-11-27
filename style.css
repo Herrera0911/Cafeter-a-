@@ -1,0 +1,174 @@
+* { box-sizing: border-box; }
+
+:root {
+  --cafe-oscuro: #3e2723;
+  --cafe: #5d4037;
+  --crema: #f9f5f0;
+  --beige: #efe5da;
+  --dorado: #d4a017;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  background: var(--crema);
+  color: var(--cafe-oscuro);
+}
+
+a { color: inherit; text-decoration: none; }
+ul { list-style: none; margin: 0; padding: 0; }
+
+.encabezado {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 1rem 1.5rem;
+  background: var(--cafe-oscuro);
+  color: #fff;
+}
+
+.logo {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #f5e1c8;
+  white-space: nowrap;
+}
+
+.busqueda {
+  flex: 1;
+  min-width: 0;
+  padding: 0.5rem 0.75rem;
+  border: 0;
+  border-radius: 6px;
+}
+
+.menu { display: flex; gap: 1.5rem; }
+.menu a:hover { text-decoration: underline; }
+
+.pagina {
+  flex: 1;
+  display: flex;
+  gap: 1rem;
+  padding: 1rem 1.5rem;
+}
+
+.lateral {
+  flex: 0 0 220px;
+  padding: 1rem;
+  background: var(--beige);
+  border-radius: 10px;
+}
+
+.lateral h2 { margin: 0 0 0.75rem; font-size: 1rem; }
+
+.categorias {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.categorias a {
+  display: block;
+  padding: 0.5rem 0.75rem;
+  border-radius: 6px;
+  font-size: 0.9rem;
+}
+
+.categorias a.activa { background: var(--cafe); color: #fff; }
+
+.principal { flex: 1; min-width: 0; }
+.productos h2 { margin: 0 0 0.75rem; font-size: 1.1rem; }
+
+.tarjetas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.tarjeta {
+  flex: 0 0 250px;
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border: 1px solid #e6dcd0;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.imagen { height: 110px; }
+.color-1 { background: #8d6e63; }
+.color-2 { background: #6d4c41; }
+.color-3 { background: #a1887f; }
+.color-4 { background: #e0b36b; }
+.color-5 { background: #795548; }
+.color-6 { background: #4e342e; }
+
+.cuerpo {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 0.75rem;
+}
+
+.cuerpo h3 { margin: 0 0 0.25rem; font-size: 1rem; }
+.cuerpo p { margin: 0 0 0.5rem; font-size: 0.85rem; color: #6d5a52; }
+.cuerpo .precio { font-weight: 700; color: var(--cafe-oscuro); }
+
+.cuerpo button {
+  margin-top: auto;
+  padding: 0.5rem;
+  border: 0;
+  border-radius: 6px;
+  background: var(--cafe);
+  color: #fff;
+  font: inherit;
+  cursor: pointer;
+}
+
+.cuerpo button:hover { background: var(--cafe-oscuro); }
+.cuerpo button:focus-visible { outline: 3px solid var(--dorado); outline-offset: 2px; }
+
+.producto-del-dia {
+  order: -1;
+  background: #fff6dc;
+  border: 2px solid var(--dorado);
+}
+
+.etiqueta {
+  align-self: flex-end;
+  margin-bottom: 0.5rem;
+  padding: 0.15rem 0.6rem;
+  border-radius: 999px;
+  background: var(--dorado);
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.pie {
+  display: flex;
+  gap: 1.5rem;
+  padding: 1.5rem;
+  background: var(--cafe-oscuro);
+  color: #e8d9c8;
+}
+
+.columna {
+  flex: 1 1 0;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.columna h2 { margin: 0 0 0.5rem; font-size: 0.95rem; color: #fff; }
+.columna p { margin: 0 0 0.25rem; font-size: 0.85rem; }
+
+@media (max-width: 700px) {
+  .pagina { flex-direction: column; }
+  .lateral { flex: none; }
+  .encabezado { flex-wrap: wrap; }
+}
+message.txt
